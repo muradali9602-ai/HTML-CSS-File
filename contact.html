@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Games Dashboard - Registration</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <div class="hamburger" onclick="toggleSidebar()">&#9776;</div>
+
+  <div class="sidebar" id="sidebar">
+    <h2>Games</h2>
+    <ul>
+      <a href="home.html"><li><span class="icon">&#x1F3E0;</span><span class="text">Home</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3CF;</span><span class="text">Cricket</span></li></a>
+      <a href="#"><li><span class="icon">&#x26BD;</span><span class="text">Football</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3C0;</span><span class="text">Basketball</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3BE;</span><span class="text">Tennis</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3D1;</span><span class="text">Hockey</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F94A;</span><span class="text">Boxing</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F938;</span><span class="text">Gymnastics</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3F9;</span><span class="text">Archery</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3D3;</span><span class="text">Table Tennis</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3C7;</span><span class="text">Horse Riding</span></li></a>
+      <a href="#"><li><span class="icon">&#x1F3C3;</span><span class="text">Athletics</span></li></a>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <div class="navbar">
+      <div class="logo">
+        <div class="logo-icon">&#x1F3C6;</div>
+        <div class="logo-text">
+          <div class="main-title">Physical Games</div>
+          <div class="sub-title">Dashboard</div>
+        </div>
+      </div>
+      <a href="home.html">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">More..&#9662;</a>
+      <button class="login-btn"><a href="contact.html">Login</a></button>
+    </div>
+
+    <div class="container">
+      <form class="form-box">
+        <h2>Registration</h2>
+
+        <div class="radio-group">
+          <label><input type="radio" name="type" checked /> Personal</label>
+          <label><input type="radio" name="type" /> Company</label>
+        </div>
+
+        <div class="input-box">
+          <span class="icon">📧</span>
+          <input type="email" placeholder="Email" required />
+        </div>
+
+        <div class="input-box">
+          <span class="icon">👤</span>
+          <input type="text" placeholder="Name" required />
+        </div>
+
+        <div class="input-box">
+          <span class="icon">🔒</span>
+          <input type="password" placeholder="Password" required />
+        </div>
+
+        <div class="radio-group">
+          <label><input type="radio" name="gender" checked /> Male</label>
+          <label><input type="radio" name="gender" /> Female</label>
+        </div>
+
+        <p class="terms">
+          By clicking Register, you agree to our <a href="#">Privacy Policy</a>.
+        </p>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

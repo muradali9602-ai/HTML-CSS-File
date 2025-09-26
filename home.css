@@ -1,0 +1,326 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .hamburger {
+      font-size: 30px;
+      cursor: pointer;
+      padding: 15px 20px;
+      color: black;
+      position: fixed;
+      top: -5px;
+      left: 0;
+      z-index: 1100;
+      border-radius: 5px;
+      user-select: none;
+    }
+
+    .hamburger:hover {
+      transform: scale(1.08);
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 60px;
+      left: -220px;
+      width: 220px;
+      height: 100vh;
+      background-color: #fff;
+      border-right: 1px solid #ddd;
+      padding: 20px;
+      overflow-y: auto;
+      transition: left 0.3s ease;
+      z-index: 1000;
+    }
+
+    .sidebar.active {
+      left: 0;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar ul li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+      color: #555;
+      cursor: pointer;
+      font-size: 1.1rem;
+      padding: 5px 8px;
+      border-radius: 8px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .sidebar ul li:hover {
+      background-color: #f0f4ff;
+      color: #007bff;
+    }
+
+    .sidebar ul li .icon {
+      font-size: 1.4rem;
+    }
+
+    .sidebar ul li .text {
+      font-size: 1rem;
+    }
+
+    .main-content {
+      margin-left: 0;
+      display: flex;
+      flex-direction: column;
+      background: url(background2.jpeg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      min-height: 100vh;
+    }
+
+
+
+    .sidebar a {
+      list-style-type: none;
+      text-decoration: none;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: auto;
+      background-color: #fff;
+      border-bottom: 1px solid #ddd;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+      gap: 10px;
+      z-index: 9;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #000;
+      margin: 5px;
+      font-size: 0.95rem;
+    }
+
+    .navbar a:hover {
+      color: #146cca;
+    }
+
+    .login-btn {
+      padding: 6px 12px;
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+
+    .login-btn a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .login-btn:hover {
+      color: white;
+      background-color: #0056b3;
+      transform: scale(1.06);
+      transition: all 0.3s;
+    }
+
+    .logo {
+      flex: 1 1 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      color: #00c6ff;
+      box-shadow: 0 0 10px rgba(0, 198, 255, 0.5);
+      border-radius: 8px;
+      padding: 5px 10px;
+    }
+
+    .logo-icon {
+      font-size: 30px;
+    }
+
+    .logo-text .main-title {
+      font-size: 18px;
+    }
+
+    .logo-text .sub-title {
+      font-size: 12px;
+      color: #aaa;
+      text-transform: uppercase;
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      padding: 160px 20px 20px 20px;
+    }
+
+    .card {
+      width: 90vw;
+      max-width: 300px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .card h3 {
+      margin: 15px;
+      color: #007bff;
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    .card a h3:hover {
+      transform: scale(1.05);
+      transition: all 0.4s 0.1s;
+    }
+
+    .card p {
+      margin: 0 15px 15px;
+      color: #555;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    .cards::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .cards::-webkit-scrollbar-thumb {
+      background-color: #007bff;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 768px) {
+      .cards {
+        padding-top: 180px;
+      }
+
+      .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 10px;
+      }
+
+      .logo {
+        flex: 1 1 100%;
+        justify-content: center;
+      }
+
+      .navbar a {
+        font-size: 0.85rem;
+        padding: 4px 8px;
+      }
+
+      .login-btn {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+      }
+
+      .card {
+        width: 220px;
+        height: 350px;
+      }
+
+      .card-img {
+        height: 160px;
+      }
+
+      .card p {
+        font-size: 0.85rem;
+      }
+
+      .card h3 {
+        font-size: 1.2rem;
+      }
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .overlay img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 10px;
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+      transform: scale(0.85);
+      opacity: 0;
+      transition: all 0.4s ease;
+    }
+
+    .overlay.active img {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 40px;
+      font-weight: bold;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .close-btn:hover {
+      color: red;
+    }
